@@ -95,6 +95,18 @@ Common Instagram growth topics include:
 
 ---
 
+# Reel Check Tool
+
+A free command-line tool for Instagram Reels. It checks a video against Reel requirements (codec, size, frame rate, audio, duration) before you upload, and it can render a clip that passes.
+
+```sh
+hit check --human clip.mp4
+```
+
+- [hit](https://github.com/viftode4/hit) - Open-source CLI that checks and renders Instagram Reels and publishes only after your approval.
+
+---
+
 # Who This Is For
 
 These tools may be useful for:
